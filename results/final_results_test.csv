@@ -1,0 +1,13 @@
+experiment,method,Rank-1 [%],Rank-5 [%]
+Exp. II: whole images,LBP,23.0,46.3
+Exp. II: whole images,HOG,26.8,55.9
+Exp. II: whole images,Dense SIFT,27.1,52.4
+Exp. II: whole images,CNN (FaceNet),98.0,99.7
+Exp. III: Viola-Jones pipeline,LBP,32.9,57.2
+Exp. III: Viola-Jones pipeline,HOG,38.2,62.5
+Exp. III: Viola-Jones pipeline,Dense SIFT,34.2,55.9
+Exp. III: Viola-Jones pipeline,CNN (FaceNet),98.7,99.2
+Reference: ground-truth crops,LBP,33.4,58.5
+Reference: ground-truth crops,HOG,32.9,56.7
+Reference: ground-truth crops,Dense SIFT,32.2,58.5
+Reference: ground-truth crops,CNN (FaceNet),98.5,99.7
